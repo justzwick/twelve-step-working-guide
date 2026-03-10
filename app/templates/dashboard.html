@@ -1,0 +1,12 @@
+
+<h1>Steps</h1>
+
+<ul>
+{% for step in steps %}
+<li>
+<a href="/step/{{ step.id }}">
+Step {{ step.step_number }}
+</a>
+</li>
+{% endfor %}
+</ul>

@@ -1,0 +1,12 @@
+
+<h1>Questions</h1>
+
+<ul>
+{% for q in questions %}
+<li>
+<a href="/question/{{ q.id }}">
+{{ q.question_text[:80] }}...
+</a>
+</li>
+{% endfor %}
+</ul>
